@@ -1,2 +1,5 @@
 # python-beginner-practice
-my first github repository for learning and practicing python
+welcome to my github repository!
+I am learning python programming and practicing basic coding concepts.
+## my goal
+To improve my programming skills and build projects
